@@ -30,8 +30,8 @@
 
 <!-- ALTERNANCE:START -->
 ```text
-Alternance  █████████████░░░░░░░  62.7 %
-Fin dans    272 jours (31 août 2027)
+Alternance  █████████████░░░░░░░  63.0 %
+Fin dans    270 jours (31 août 2027)
 ```
 <!-- ALTERNANCE:END -->
 
@@ -69,7 +69,7 @@ class Thomas:
 </table>
 
 <!-- EXCUSE:START -->
-> 🐛 **Excuse du jour pour le commit cassé :** Problème entre la chaise et le clavier.
+> 🐛 **Excuse du jour pour le commit cassé :** J'ai suivi la doc. La doc avait tort.
 <!-- EXCUSE:END -->
 
 ## 🛠️ Stack & outils
@@ -88,7 +88,7 @@ class Thomas:
 
 <!-- PROJETS:START -->
 - [**liste-noel**](https://github.com/thomas370/liste-noel)  
-  <sub>`HTML` · mis à jour il y a 12 jours</sub>
+  <sub>`HTML` · mis à jour il y a 14 jours</sub>
 - [**account-Price-steam**](https://github.com/thomas370/account-Price-steam) — account-Price-steam  
   <sub>`Lua` · mis à jour il y a 8 mois</sub>
 <!-- PROJETS:END -->
@@ -134,7 +134,7 @@ class Thomas:
 </p>
 
 <!-- MAJ:START -->
-<p align="center"><sub>🐍 Mis à jour automatiquement le 2 décembre 2026 par un script Python</sub></p>
+<p align="center"><sub>🐍 Mis à jour automatiquement le 4 décembre 2026 par un script Python</sub></p>
 <!-- MAJ:END -->
 
 <!-- ===================== PIED DE PAGE ===================== -->
