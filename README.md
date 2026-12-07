@@ -30,8 +30,8 @@
 
 <!-- ALTERNANCE:START -->
 ```text
-Alternance  █████████████░░░░░░░  63.2 %
-Fin dans    268 jours (31 août 2027)
+Alternance  █████████████░░░░░░░  63.4 %
+Fin dans    267 jours (31 août 2027)
 ```
 <!-- ALTERNANCE:END -->
 
@@ -69,7 +69,7 @@ class Thomas:
 </table>
 
 <!-- EXCUSE:START -->
-> 🐛 **Excuse du jour pour le commit cassé :** C'est pas cassé, c'est en maintenance.
+> 🐛 **Excuse du jour pour le commit cassé :** Commit de 2h du mat'. Erreur de débutant.
 <!-- EXCUSE:END -->
 
 ## 🛠️ Stack & outils
@@ -88,7 +88,7 @@ class Thomas:
 
 <!-- PROJETS:START -->
 - [**liste-noel**](https://github.com/thomas370/liste-noel)  
-  <sub>`HTML` · mis à jour il y a 16 jours</sub>
+  <sub>`HTML` · mis à jour il y a 17 jours</sub>
 - [**account-Price-steam**](https://github.com/thomas370/account-Price-steam) — account-Price-steam  
   <sub>`Lua` · mis à jour il y a 8 mois</sub>
 <!-- PROJETS:END -->
@@ -134,7 +134,7 @@ class Thomas:
 </p>
 
 <!-- MAJ:START -->
-<p align="center"><sub>🐍 Mis à jour automatiquement le 6 décembre 2026 par un script Python</sub></p>
+<p align="center"><sub>🐍 Mis à jour automatiquement le 7 décembre 2026 par un script Python</sub></p>
 <!-- MAJ:END -->
 
 <!-- ===================== PIED DE PAGE ===================== -->
