@@ -30,8 +30,8 @@
 
 <!-- ALTERNANCE:START -->
 ```text
-Alternance  █████████████░░░░░░░  63.5 %
-Fin dans    266 jours (31 août 2027)
+Alternance  █████████████░░░░░░░  63.6 %
+Fin dans    265 jours (31 août 2027)
 ```
 <!-- ALTERNANCE:END -->
 
@@ -69,7 +69,7 @@ class Thomas:
 </table>
 
 <!-- EXCUSE:START -->
-> 🐛 **Excuse du jour pour le commit cassé :** Trackmania m'a appris qu'on peut toujours repartir du checkpoint.
+> 🐛 **Excuse du jour pour le commit cassé :** J'étais en tête-à-queue mental après une partie de Rocket League.
 <!-- EXCUSE:END -->
 
 ## 🛠️ Stack & outils
@@ -88,7 +88,7 @@ class Thomas:
 
 <!-- PROJETS:START -->
 - [**liste-noel**](https://github.com/thomas370/liste-noel)  
-  <sub>`HTML` · mis à jour il y a 18 jours</sub>
+  <sub>`HTML` · mis à jour il y a 19 jours</sub>
 - [**account-Price-steam**](https://github.com/thomas370/account-Price-steam) — account-Price-steam  
   <sub>`Lua` · mis à jour il y a 8 mois</sub>
 <!-- PROJETS:END -->
@@ -134,7 +134,7 @@ class Thomas:
 </p>
 
 <!-- MAJ:START -->
-<p align="center"><sub>🐍 Mis à jour automatiquement le 8 décembre 2026 par un script Python</sub></p>
+<p align="center"><sub>🐍 Mis à jour automatiquement le 9 décembre 2026 par un script Python</sub></p>
 <!-- MAJ:END -->
 
 <!-- ===================== PIED DE PAGE ===================== -->
