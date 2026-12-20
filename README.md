@@ -30,8 +30,8 @@
 
 <!-- ALTERNANCE:START -->
 ```text
-Alternance  █████████████░░░░░░░  65.0 %
-Fin dans    255 jours (31 août 2027)
+Alternance  █████████████░░░░░░░  65.2 %
+Fin dans    254 jours (31 août 2027)
 ```
 <!-- ALTERNANCE:END -->
 
@@ -69,7 +69,7 @@ class Thomas:
 </table>
 
 <!-- EXCUSE:START -->
-> 🐛 **Excuse du jour pour le commit cassé :** C'est l'alternant. Ah… c'est moi l'alternant.
+> 🐛 **Excuse du jour pour le commit cassé :** Une mise à jour de VS Code a tout changé.
 <!-- EXCUSE:END -->
 
 ## 🛠️ Stack & outils
@@ -88,7 +88,7 @@ class Thomas:
 
 <!-- PROJETS:START -->
 - [**liste-noel**](https://github.com/thomas370/liste-noel)  
-  <sub>`HTML` · mis à jour il y a 29 jours</sub>
+  <sub>`HTML` · mis à jour il y a 1 mois</sub>
 - [**account-Price-steam**](https://github.com/thomas370/account-Price-steam) — account-Price-steam  
   <sub>`Lua` · mis à jour il y a 8 mois</sub>
 <!-- PROJETS:END -->
@@ -134,7 +134,7 @@ class Thomas:
 </p>
 
 <!-- MAJ:START -->
-<p align="center"><sub>🐍 Mis à jour automatiquement le 19 décembre 2026 par un script Python</sub></p>
+<p align="center"><sub>🐍 Mis à jour automatiquement le 20 décembre 2026 par un script Python</sub></p>
 <!-- MAJ:END -->
 
 <!-- ===================== PIED DE PAGE ===================== -->
