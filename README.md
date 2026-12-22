@@ -30,8 +30,8 @@
 
 <!-- ALTERNANCE:START -->
 ```text
-Alternance  █████████████░░░░░░░  65.3 %
-Fin dans    253 jours (31 août 2027)
+Alternance  █████████████░░░░░░░  65.4 %
+Fin dans    252 jours (31 août 2027)
 ```
 <!-- ALTERNANCE:END -->
 
@@ -69,7 +69,7 @@ class Thomas:
 </table>
 
 <!-- EXCUSE:START -->
-> 🐛 **Excuse du jour pour le commit cassé :** Le ticket disait « urgent », pas « fonctionnel ».
+> 🐛 **Excuse du jour pour le commit cassé :** Problème entre la chaise et le clavier.
 <!-- EXCUSE:END -->
 
 ## 🛠️ Stack & outils
@@ -134,7 +134,7 @@ class Thomas:
 </p>
 
 <!-- MAJ:START -->
-<p align="center"><sub>🐍 Mis à jour automatiquement le 21 décembre 2026 par un script Python</sub></p>
+<p align="center"><sub>🐍 Mis à jour automatiquement le 22 décembre 2026 par un script Python</sub></p>
 <!-- MAJ:END -->
 
 <!-- ===================== PIED DE PAGE ===================== -->
