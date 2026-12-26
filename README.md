@@ -30,8 +30,8 @@
 
 <!-- ALTERNANCE:START -->
 ```text
-Alternance  █████████████░░░░░░░  65.8 %
-Fin dans    249 jours (31 août 2027)
+Alternance  █████████████░░░░░░░  66.0 %
+Fin dans    248 jours (31 août 2027)
 ```
 <!-- ALTERNANCE:END -->
 
@@ -69,7 +69,7 @@ class Thomas:
 </table>
 
 <!-- EXCUSE:START -->
-> 🐛 **Excuse du jour pour le commit cassé :** J'ai mis un try/except, donc techniquement ça marche.
+> 🐛 **Excuse du jour pour le commit cassé :** C'est pas cassé, c'est en maintenance.
 <!-- EXCUSE:END -->
 
 ## 🛠️ Stack & outils
@@ -134,7 +134,7 @@ class Thomas:
 </p>
 
 <!-- MAJ:START -->
-<p align="center"><sub>🐍 Mis à jour automatiquement le 25 décembre 2026 par un script Python</sub></p>
+<p align="center"><sub>🐍 Mis à jour automatiquement le 26 décembre 2026 par un script Python</sub></p>
 <!-- MAJ:END -->
 
 <!-- ===================== PIED DE PAGE ===================== -->
