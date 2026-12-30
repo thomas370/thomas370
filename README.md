@@ -30,8 +30,8 @@
 
 <!-- ALTERNANCE:START -->
 ```text
-Alternance  █████████████░░░░░░░  66.4 %
-Fin dans    245 jours (31 août 2027)
+Alternance  █████████████░░░░░░░  66.5 %
+Fin dans    244 jours (31 août 2027)
 ```
 <!-- ALTERNANCE:END -->
 
@@ -69,7 +69,7 @@ class Thomas:
 </table>
 
 <!-- EXCUSE:START -->
-> 🐛 **Excuse du jour pour le commit cassé :** J'étais en tête-à-queue mental après une partie de Rocket League.
+> 🐛 **Excuse du jour pour le commit cassé :** Ça marche sur ma machine.
 <!-- EXCUSE:END -->
 
 ## 🛠️ Stack & outils
@@ -134,7 +134,7 @@ class Thomas:
 </p>
 
 <!-- MAJ:START -->
-<p align="center"><sub>🐍 Mis à jour automatiquement le 29 décembre 2026 par un script Python</sub></p>
+<p align="center"><sub>🐍 Mis à jour automatiquement le 30 décembre 2026 par un script Python</sub></p>
 <!-- MAJ:END -->
 
 <!-- ===================== PIED DE PAGE ===================== -->
